@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АМИ ПРОФ — Охрана труда, пожарная безопасность</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="АМИ ПРОФ" class="logo__img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+        <span class="logo__fallback">
+          <span class="logo__house">&#9962;</span>
+          <span><span class="logo__ami">АМИ</span><span class="logo__prof">ПРОФ</span></span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#news" class="nav__link">Новости</a>
+        <a href="#promo" class="nav__link">Акции</a>
+        <a href="#docs" class="nav__link">Документы</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__right">
+        <div class="header__phone-wrap">
+          <a href="tel:+73517778070" class="header__phone">+7 (351) 777-80-70 <span class="arrow-down">&#9660;</span></a>
+          <a href="#contacts" class="header__callback">Заказать звонок</a>
+        </div>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">О нас</a>
+      <a href="#services">Услуги</a>
+      <a href="#news">Новости</a>
+      <a href="#promo">Акции</a>
+      <a href="#docs">Документы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+73517778070" class="mobile-menu__phone">+7 (351) 777-80-70</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <img src="images/Group 5.png" alt="" class="hero__img" />
+    <div class="container hero__content">
+      <h1 class="hero__title">
+        Охрана труда<br />
+        Пожарная безопасность<br />
+        Обучение сотрудников
+      </h1>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="services__wave-wrap">
+      <svg class="services__wave" viewBox="0 0 1200 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M 600 20 C 200 20, 80 180, 80 240 C 80 300, 400 320, 600 320
+                 C 800 320, 1120 340, 1120 420 C 1120 500, 800 520, 600 520
+                 C 400 520, 80 540, 80 620 C 80 700, 400 720, 600 720
+                 C 800 720, 1120 740, 1120 820"
+              stroke="#111" stroke-width="1" fill="none" opacity="0.3"/>
+      </svg>
+    </div>
+    <div class="container">
+      <h2 class="section-title text-center">Наши услуги</h2>
+
+      <div class="svc-row">
+        <div class="svc-row__img">
+          <img src="images/Group 1.png" alt="Промышленная безопасность" />
+        </div>
+        <div class="svc-row__body">
+          <h3>Промышленная безопасность</h3>
+          <p>Создаем и интегрируем актуальные системы безопасности, осуществляем полное сопровождение предприятий. Все услуги: от аудита до проектов «под ключ» и разработки документации на все виды объектов.</p>
+          <a href="#" class="btn-outline">показать больше</a>
+        </div>
+      </div>
+
+      <div class="svc-row svc-row--right">
+        <div class="svc-row__body">
+          <h3>Охрана труда</h3>
+          <p>Создаем и интегрируем актуальные системы безопасности, осуществляем полное сопровождение предприятий. Все услуги: от аудита до проектов «под ключ» и разработки документации на все виды объектов.</p>
+          <a href="#" class="btn-outline">показать больше</a>
+        </div>
+        <div class="svc-row__img">
+          <img src="images/Group (2).png" alt="Охрана труда" />
+        </div>
+      </div>
+
+      <div class="svc-row">
+        <div class="svc-row__img">
+          <img src="images/Group (3).png" alt="Обучение рабочих" />
+        </div>
+        <div class="svc-row__body">
+          <h3>Обучение рабочих</h3>
+          <p>Создаем и интегрируем актуальные системы безопасности, осуществляем полное сопровождение предприятий. Все услуги: от аудита до проектов «под ключ» и разработки документации на все виды объектов.</p>
+          <a href="#" class="btn-outline">показать больше</a>
+        </div>
+      </div>
+
+      <div class="svc-row svc-row--right">
+        <div class="svc-row__body">
+          <h3>Обучение лиц с ограниченными<br/>возможностями здоровья</h3>
+          <p>Создаем и интегрируем актуальные системы безопасности, осуществляем полное сопровождение предприятий. Все услуги: от аудита до проектов «под ключ» и разработки документации на все виды объектов.</p>
+          <a href="#" class="btn-outline">показать больше</a>
+        </div>
+        <div class="svc-row__img">
+          <img src="images/Group 9.png" alt="Обучение ОВЗ" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title text-center">Проекты</h2>
+
+      <div class="project-item">
+        <div class="project-item__left">
+          <h3 class="project-item__name">Название проекта 1</h3>
+          <span class="project-item__date">12/2020</span>
+        </div>
+        <div class="project-item__img">
+          <img src="images/project-1.jpg" alt="Проект 1" onerror="this.style.display='none'; this.parentElement.style.background='#E8A020';" />
+        </div>
+        <div class="project-item__right">
+          <p class="project-item__desc">Очень много текста примерно на три строчки, ибо больше никто читать не будет.</p>
+          <a href="#" class="arrow-btn">&#8250;</a>
+        </div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-item__left">
+          <h3 class="project-item__name">Название проекта 2</h3>
+          <span class="project-item__date">12/2020</span>
+        </div>
+        <div class="project-item__img">
+          <img src="images/Rectangle 35.png" alt="Проект 2" onerror="this.style.display='none'; this.parentElement.style.background='#E8A020';" />
+        </div>
+        <div class="project-item__right">
+          <p class="project-item__desc">Очень много текста примерно на три строчки, ибо больше никто читать не будет.</p>
+          <a href="#" class="arrow-btn">&#8250;</a>
+        </div>
+      </div>
+
+      <div class="projects__more">
+        <a href="#" class="show-all show-all--dark">Все проекты &gt;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container reviews__inner">
+      <div class="reviews__content">
+        <h2 class="section-title section-title--white text-center">ОТЗЫВЫ КЛИЕНТОВ</h2>
+        
+        <div class="slider-viewport" id="reviewsViewport">
+          <div class="slider-track" id="reviewsTrack">
+            <div class="doc-card">
+              <div class="doc-card__img-wrap">
+                  <img src="images/Rectangle 17.png" alt="Отзыв 1" />
+              </div>
+            </div>
+            <div class="doc-card">
+              <div class="doc-card__img-wrap">
+                  <img src="images/Rectangle 18.png" alt="Отзыв 2" />
+              </div>
+            </div>
+            <div class="doc-card">
+              <div class="doc-card__img-wrap">
+                  <img src="images/Rectangle 20.png" alt="Отзыв 3" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-footer">
+          <div class="slider-controls">
+            <button class="slider-btn" id="revPrev">&#8249;</button>
+            <button class="slider-btn active" id="revNext">&#8250;</button>
+          </div>
+          <a href="#" class="show-all">ПОКАЗАТЬ ВСЕ</a>
+        </div>
+
+      </div>
+      <div class="reviews__illus">
+        <img src="images/review, rating, comment, star rating, customer, man.png" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <div class="news__bg-split"></div>
+    <div class="container news__inner">
+      <div class="news__label">
+        <h2>Рубрика<br />важных<br />новостей</h2>
+        <img src="images/article man, article, reading, man, male, person.png" alt="" class="news__illus" />
+      </div>
+      <div class="news__cards">
+        <div class="news-card news-card--first">
+          <h4>Важная новость</h4>
+          <span class="news-card__date">12/2020</span>
+          <p>Очень много текста примерно на три строчки, ибо больше никто читать не будет.</p>
+          <a href="#" class="arrow-btn arrow-btn--sm">&#8250;</a>
+        </div>
+        <div class="news-card">
+          <h4>Важная новость</h4>
+          <span class="news-card__date">12/2020</span>
+          <p>Очень много текста примерно на три строчки, ибо больше никто читать не будет.</p>
+          <a href="#" class="arrow-btn arrow-btn--sm">&#8250;</a>
+        </div>
+        <div class="news-card">
+          <h4>Важная новость</h4>
+          <span class="news-card__date">12/2020</span>
+          <p>Очень много текста примерно на три строчки, ибо больше никто читать не будет.</p>
+          <a href="#" class="arrow-btn arrow-btn--sm">&#8250;</a>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="news__more">
+        <a href="#" class="show-all show-all--dark font-bold">ВСЕ НОВОСТИ</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contacts">
+    <div class="cta__bg">
+      <svg viewBox="0 0 1440 300" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,150 C200,280 400,20 720,150 C1040,280 1240,20 1440,150" stroke="#111" stroke-width="1" fill="none" opacity="0.15"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="cta__wrapper">
+        <img src="images/call man, call, man, telephone, communication.png" alt="" class="cta__person cta__person--left" />
+        <div class="cta__box">
+          <h2>ВОПРОСЫ?</h2>
+          <p>Оставьте заявку и мы с Вами свяжемся</p>
+          <div class="cta__fields">
+            <div class="input-group">
+              <input type="text" id="ctaName" placeholder="Ваше имя" />
+            </div>
+            <div class="input-group">
+              <input type="tel" id="ctaPhone" placeholder="+7 (123) 456 78 89" />
+            </div>
+          </div>
+          <button class="btn-outline-gold" id="ctaSubmit">оставить заявку</button>
+        </div>
+        <img src="images/call woman, call, woman, telephone, communication.png" alt="" class="cta__person cta__person--right" />
+      </div>
+    </div>
+  </section>
+
+  <section class="articles" id="articles">
+    <div class="container">
+      <h2 class="section-title text-center">ПОЛЕЗНЫЕ СТАТЬИ</h2>
+      <div class="articles__grid">
+        <div class="article-card">
+          <h4>Заголовок</h4>
+          <span class="article-card__date">12 февраля</span>
+          <p>Тут текст на несколько строк Тут текст на несколько строк Тут текст точно на несколько строк Тут текст</p>
+        </div>
+        <div class="article-card">
+          <h4>Заголовок</h4>
+          <span class="article-card__date">12 февраля</span>
+          <p>Тут текст на несколько строк Тут текст на несколько строк Тут текст точно на несколько строк Тут текст</p>
+        </div>
+        <div class="article-card">
+          <h4>Заголовок</h4>
+          <span class="article-card__date">12 февраля</span>
+          <p>Тут текст на несколько строк Тут текст на несколько строк Тут текст точно на несколько строк Тут текст</p>
+        </div>
+        <div class="article-card">
+          <h4>Заголовок</h4>
+          <span class="article-card__date">12 февраля</span>
+          <p>Тут текст на несколько строк Тут текст на несколько строк Тут текст точно на несколько строк Тут текст</p>
+        </div>
+      </div>
+      <div class="articles__more">
+        <a href="#" class="show-all show-all--dark font-bold">ВСЕ СТАТЬИ</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="certs" id="docs">
+    <div class="container certs__inner">
+      <div class="certs__content">
+        <h2 class="section-title section-title--white text-center">СЕРТИФИКАТЫ</h2>
+        
+        <div class="slider-viewport" id="certsViewport">
+          <div class="slider-track" id="certsTrack">
+            <div class="doc-card">
+              <div class="doc-card__img-wrap">
+                  <img src="images/Rectangle 17 (1).png" alt="Сертификат 1" />
+              </div>
+            </div>
+            <div class="doc-card">
+              <div class="doc-card__img-wrap">
+                  <img src="images/Rectangle 20 (1).png" alt="Сертификат 2" />
+              </div>
+            </div>
+            <div class="doc-card">
+              <div class="doc-card__img-wrap">
+                  <img src="images/Rectangle 18 (1).png" alt="Сертификат 3" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-footer">
+          <div class="slider-controls">
+            <button class="slider-btn" id="certPrev">&#8249;</button>
+            <button class="slider-btn active" id="certNext">&#8250;</button>
+          </div>
+          <a href="#" class="show-all">ПОКАЗАТЬ ВСЕ</a>
+        </div>
+      </div>
+
+      <div class="certs__illus">
+        <img src="images/files, folder, file, sort, man.png" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <section class="clients" id="clients">
+    <div class="container">
+      <h2 class="section-title text-center">НАШИ КЛИЕНТЫ</h2>
+      <div class="clients__grid">
+        <div class="client-logo"><img src="images/Rectangle 143.png" alt="Вега" /></div>
+        <div class="client-logo"><img src="images/Rectangle 144.png" alt="Ducharme" /></div>
+        <div class="client-logo"><img src="images/Rectangle 145.png" alt="Volans" /></div>
+        <div class="client-logo"><img src="images/Rectangle 146.png" alt="Mattias" /></div>
+        <div class="client-logo"><img src="images/Rectangle 139.png" alt="Volans" /></div>
+        <div class="client-logo"><img src="images/Rectangle 140.png" alt="Mattias" /></div>
+        <div class="client-logo"><img src="images/Rectangle 141.png" alt="poff" /></div>
+        <div class="client-logo"><img src="images/Rectangle 142.png" alt="Ducharme" /></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <p class="footer__head">О нас</p>
+        <a href="#">Новости</a>
+        <a href="#">Статьи</a>
+        <a href="#">Сертификаты</a>
+        <a href="#">Объекты</a>
+        <a href="#">Склад</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">Каталог</p>
+        <a href="#">Прайсы</a>
+        <a href="#">Акции</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">Контакты</p>
+      </div>
+      <div class="footer__col footer__col--wide">
+        <div class="footer__search">
+          <input type="text" placeholder="Поиск" />
+          <button aria-label="Найти">&#128269;</button>
+        </div>
+        <div class="footer__contacts">
+          <a href="mailto:hello@stkrost.ru"><img src="data:image/svg+xml;utf8,<svg fill='%23fff' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/></svg>" width="14" style="margin-right:4px; vertical-align:middle;"> hello@stkrost.ru</a>
+          <a href="tel:+73517000771"><img src="data:image/svg+xml;utf8,<svg fill='%23fff' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/></svg>" width="14" style="margin-right:4px; vertical-align:middle;"> +7 (351) 700-07-71</a>
+        </div>
+        <div class="footer__contacts footer__contacts--row2">
+          <span><img src="data:image/svg+xml;utf8,<svg fill='%23fff' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z'/></svg>" width="14" style="margin-right:4px; vertical-align:middle;"> г. Челябинск</span>
+          <a href="#contacts" class="btn-gold">Обратный звонок</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© 2020 Universe. Все права защищены</span>
+        <img src="images/logo intek.png" alt="INTEC" class="footer__intec" onerror="this.outerHTML='<span style='color:#666;font-size:12px'>INTEC</span>'" />
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
